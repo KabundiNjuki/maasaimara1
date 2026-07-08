@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Great Migration — Maasai Mara</title>
+<meta name="description" content="Nature's most spectacular show — the annual Great Wildebeest Migration across the Serengeti-Mara ecosystem.">
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+
+<header class="hero">
+  <div class="bg" data-parallax="0.35" style="background-image:url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=2000')"></div>
+  <div class="inner">
+    <h1 data-words>The Great Migration</h1>
+    <p class="sub reveal" data-delay="2">Nature's most spectacular show.</p>
+  </div>
+  <div class="scroll-arrow">↓</div>
+</header>
+
+<!-- ROUTE MAP -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Migration Route</span>
+    <h2 class="section-title reveal">The Annual Circuit</h2>
+    <p class="section-sub reveal">From the Serengeti to the Mara and back — a journey of life.</p>
+    <div class="map-wrap reveal" style="aspect-ratio:16/10">
+      <svg class="map-svg" viewBox="0 0 1000 600">
+        <g class="map-svg-inner">
+          <rect width="1000" height="600" fill="#e9d9a8"/>
+          <path fill="#c9a14a" stroke="#5a4220" stroke-width="3" d="M150,80 L850,80 L880,540 L120,540 Z"/>
+          <text x="500" y="50" text-anchor="middle" font-family="Cormorant Garamond" font-size="22" fill="#3c2a1a">KENYA / TANZANIA</text>
+          <line x1="120" y1="180" x2="880" y2="180" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>
+          <text x="140" y="170" font-family="Inter" font-size="13" fill="#3c2a1a">Maasai Mara (Kenya)</text>
+          <text x="140" y="200" font-family="Inter" font-size="13" fill="#3c2a1a">Serengeti (Tanzania)</text>
+        </g>
+      </svg>
+      <svg class="route-svg" viewBox="0 0 1000 600" preserveAspectRatio="none">
+        <path class="route-path" d="M500,500 C400,460 350,420 380,360 C420,300 520,280 600,260 C700,240 750,200 700,150 C650,110 500,120 420,160 C340,200 300,280 350,360 C400,440 480,490 500,500 Z"/>
+      </svg>
+      <button class="map-pin" data-title="Serengeti Plains" data-desc="January – March: Calving season begins on the southern Serengeti plains." style="left:50%;top:83%"></button>
+      <button class="map-pin" data-title="Central Serengeti Calving" data-desc="February: Peak calving — 8,000 calves born per day." style="left:38%;top:65%"></button>
+      <button class="map-pin" data-title="Western Corridor" data-desc="June: First river crossings at the Grumeti." style="left:35%;top:42%"></button>
+      <button class="map-pin" data-title="Mara River Crossing" data-desc="July – September: The iconic Mara River crossings." style="left:50%;top:25%"></button>
+      <button class="map-pin" data-title="Maasai Mara" data-desc="August – October: Herds spread across the Mara plains." style="left:65%;top:22%"></button>
+      <button class="map-pin" data-title="Return South" data-desc="November – December: The herds head back to the calving grounds." style="left:70%;top:55%"></button>
+      <div class="popover"></div>
+      <div class="map-controls"><button data-zoom="in">+</button><button data-zoom="out">−</button></div>
+      <button class="map-toggle">Habitat View</button>
+    </div>
+  </div>
+</section>
+
+<div class="pullquote">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=2000')"></div>
+  <q>Over 1.5 million wildebeest. Hundreds of thousands of zebras and gazelles. One unstoppable journey.</q>
+</div>
+
+<!-- STORY -->
+<section>
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">The Story</span>
+      <h2 class="section-title">Nature's Spectacular Show</h2>
+      <p>Every year, the Maasai Mara becomes the stage for one of the most dramatic and awe-inspiring wildlife events on the planet – The Great Migration. This extraordinary natural phenomenon sees over 1.5 million wildebeest, along with hundreds of thousands of zebras and gazelles, embark on a perilous journey across the vast plains of the Serengeti and the Mara in search of fresh grazing lands.</p>
+    </div>
+    <img class="reveal" data-delay="2" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1400" alt="">
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section style="background:#f3ead3">
+  <div class="container">
+    <span class="eyebrow reveal">12-Month Calendar</span>
+    <h2 class="section-title reveal">Where Are The Herds?</h2>
+    <div class="calendar reveal" id="calendar"></div>
+    <div class="cal-detail reveal" id="cal-detail"></div>
+  </div>
+</section>
+
+<!-- KEY FACTS -->
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal"><div class="num"><span data-count="1.5" data-decimals="1">0</span>M</div><div class="lbl">Wildebeest</div></div>
+      <div class="stat reveal" data-delay="2"><div class="num"><span data-count="500">0</span>K+</div><div class="lbl">Zebras & Gazelles</div></div>
+      <div class="stat reveal" data-delay="3"><div class="num"><span data-count="1">0</span></div><div class="lbl">Annual Cycle</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:#120c06;color:#f3e9cf;text-align:center;padding:140px 24px">
+  <div class="reveal">
+    <h2 style="color:#fff;font-size:clamp(2.4rem,5vw,4.5rem)">Witness it for yourself</h2>
+    <p style="color:#d8c89a;margin:18px auto 32px;max-width:600px">Plan your journey to the Mara and stand witness to the greatest show on Earth.</p>
+    <a class="btn pulse" href="connect.html">Connect With Us →</a>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="partials.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

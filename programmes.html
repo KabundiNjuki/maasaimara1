@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programmes — Maasai Mara</title>
+<meta name="description" content="Conservation and management programmes driving change in the Maasai Mara.">
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+
+<header class="hero" style="min-height:75vh">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=2000')"></div>
+  <div class="inner">
+    <h1 data-words>Our Programmes</h1>
+    <p class="sub reveal" data-delay="2">Conservation and management initiatives driving change.</p>
+  </div>
+  <div class="scroll-arrow">↓</div>
+</header>
+
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Management & Conservation</span>
+    <h2 class="section-title reveal">Programmes Overview</h2>
+    <p class="section-sub reveal">A coordinated suite of initiatives protecting wildlife, habitat, and heritage.</p>
+    <div class="cards">
+      <div class="card reveal"><img src="https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=900" alt=""><div class="meta"><h3>Anti-Poaching</h3><p>Ranger units patrol the reserve day and night.</p></div></div>
+      <div class="card reveal" data-delay="2"><img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=900" alt=""><div class="meta"><h3>Wildlife Monitoring</h3><p>Tracking populations and ecosystem health.</p></div></div>
+      <div class="card reveal" data-delay="3"><img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=900" alt=""><div class="meta"><h3>Community Programmes</h3><p>Empowering Maasai communities as partners.</p></div></div>
+      <div class="card reveal" data-delay="4"><img src="https://images.unsplash.com/photo-1551983289-3252b047e1aa?w=900" alt=""><div class="meta"><h3>Habitat Restoration</h3><p>Restoring riverine forest and wetlands.</p></div></div>
+      <div class="card reveal" data-delay="5"><img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=900" alt=""><div class="meta"><h3>Research & Science</h3><p>Field studies guiding every decision.</p></div></div>
+      <div class="card reveal"><img src="https://images.unsplash.com/photo-1584844115436-473eb4a4f6e9?w=900" alt=""><div class="meta"><h3>Rhino Recovery</h3><p>Protecting and expanding rhino populations.</p></div></div>
+    </div>
+    <div class="center mt-40 reveal"><a class="btn ghost" style="border-color:var(--bark);color:var(--bark)" href="https://maasai-mara-reserve.com/management-programmes/" target="_blank" rel="noopener">All Programmes →</a></div>
+  </div>
+</section>
+
+<div class="pullquote">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=2000')"></div>
+  <q>Protecting one of the world's most significant ecological landscapes.</q>
+</div>
+
+<!-- GREAT MIGRATION -->
+<section style="background:#f3ead3">
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">Flagship Programme</span>
+      <h2 class="section-title">The Great Migration</h2>
+      <p>Every year over 1.5 million wildebeest, hundreds of thousands of zebras and gazelles thunder across the Mara plains in nature's most spectacular movement. Our migration programme coordinates with Tanzanian partners to safeguard the entire circuit.</p>
+      <p style="margin-top:24px"><a class="btn" href="migration.html">Join the Journey →</a></p>
+    </div>
+    <img class="reveal" data-delay="2" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1400" alt="">
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Migration Calendar</span>
+    <h2 class="section-title reveal">Where Are The Herds?</h2>
+    <p class="section-sub reveal">Click any month to see where the migration is.</p>
+    <div class="calendar reveal" id="calendar"></div>
+    <div class="cal-detail reveal" id="cal-detail"></div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="partials.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

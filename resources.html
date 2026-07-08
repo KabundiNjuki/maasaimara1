@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resources — Maasai Mara</title>
+<meta name="description" content="Field guide and educational materials about the Maasai Mara.">
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+
+<header class="hero" style="min-height:65vh">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=2000')"></div>
+  <div class="inner">
+    <h1 data-words>Resources</h1>
+    <p class="sub reveal" data-delay="2">Educational materials and information about the Mara.</p>
+  </div>
+  <div class="scroll-arrow">↓</div>
+</header>
+
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Field Guide</span>
+    <h2 class="section-title reveal">Learn About The Mara</h2>
+    <div class="tabs reveal" data-tab-group="guide">
+      <button class="active" data-tab="migration">Great Migration</button>
+      <button data-tab="culture">Maasai Culture</button>
+      <button data-tab="river">Mara River</button>
+      <button data-tab="wildlife">Wildlife</button>
+      <button data-tab="birds">Birds</button>
+    </div>
+    <div class="tab-panel active" data-tab-group="guide" data-tab="migration">
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1400" alt="">
+        <div><h3>The Great Wildebeest Migration</h3><p style="margin-top:12px">1.5 million wildebeest move in a clockwise circle between the Serengeti and the Mara each year, drawn by rainfall and fresh grass. The Mara River crossings are the migration's defining drama.</p></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-tab-group="guide" data-tab="culture">
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=1400" alt="">
+        <div><h3>Maasai Culture</h3><p style="margin-top:12px">A semi-nomadic people whose ecological knowledge has helped preserve the Mara for centuries. Their traditions of song, dance, and beadwork remain vital today.</p></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-tab-group="guide" data-tab="river">
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1612531385446-f7e6d131e1d0?w=1400" alt="">
+        <div><h3>The Mara River</h3><p style="margin-top:12px">The lifeblood of the reserve — a serpentine waterway shared by hippos, crocodiles, and the migrating herds that cross it each year.</p></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-tab-group="guide" data-tab="wildlife">
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1400" alt="">
+        <div><h3>Wildlife Species</h3><p style="margin-top:12px">From the Big 5 to over 95 species of mammals, the Mara is one of the most biodiverse savannah ecosystems on Earth.</p></div>
+      </div>
+    </div>
+    <div class="tab-panel" data-tab-group="guide" data-tab="birds">
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1574068468668-a05a11f871da?w=1400" alt="">
+        <div><h3>Bird Species</h3><p style="margin-top:12px">500+ species — eagles, vultures, rollers, secretary birds, and seasonal migrants from Europe.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM DIAGRAM -->
+<section style="background:#f3ead3">
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Ecosystem</span>
+    <h2 class="section-title reveal">How The Mara Lives</h2>
+    <p class="section-sub reveal">Click each layer of the ecosystem.</p>
+    <div class="ecosystem reveal">
+      <button class="eco-zone" data-zone="Sky" data-desc="Raptors, vultures, and migratory birds rule the airspace, scanning the plains below." style="top:10%;left:8%">Sky</button>
+      <button class="eco-zone" data-zone="Savannah" data-desc="Grasslands feed millions of grazers — wildebeest, zebra, gazelle — and their predators." style="top:38%;left:42%">Savannah</button>
+      <button class="eco-zone" data-zone="River" data-desc="The Mara River sustains hippos, crocodiles and is the stage of the iconic migration crossings." style="top:72%;left:18%">River</button>
+      <button class="eco-zone" data-zone="Forest" data-desc="Acacia woodlands shelter giraffes, leopards, and elephants seeking shade." style="top:50%;left:74%">Forest</button>
+      <button class="eco-zone" data-zone="Wetland" data-desc="Musiara Marsh teems with waterbirds, buffalo and the famed Marsh Pride of lions." style="top:80%;left:60%">Wetland</button>
+    </div>
+    <div class="cal-detail reveal" id="eco-info" style="margin-top:24px"><p>Tap a layer above to explore.</p></div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="partials.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

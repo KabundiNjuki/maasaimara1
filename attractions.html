@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attractions — Maasai Mara</title>
+<meta name="description" content="Explore the wildlife, habitats, birds, and culture of the Maasai Mara National Reserve.">
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+
+<header class="hero" style="min-height:75vh">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=2000')"></div>
+  <div class="inner">
+    <span class="eyebrow" style="color:var(--gold-light)">Discover</span>
+    <h1 data-words>Attractions</h1>
+    <p class="sub reveal" data-delay="2">Wildlife, culture, and breathtaking experiences await.</p>
+  </div>
+  <div class="scroll-arrow">↓</div>
+</header>
+
+<!-- HABITAT MAP -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Habitat Map</span>
+    <h2 class="section-title reveal">A Living Mosaic</h2>
+    <p class="section-sub reveal">Click any habitat zone to explore the species that call it home.</p>
+    <div class="map-wrap reveal" style="aspect-ratio:16/9">
+      <svg class="map-svg" viewBox="0 0 1000 600">
+        <g class="map-svg-inner">
+          <path fill="#c9a14a" stroke="#5a4220" stroke-width="3" d="M100,150 C200,80 380,90 540,120 C720,150 900,200 920,320 C940,460 780,540 600,530 C400,520 220,500 140,420 C70,360 40,220 100,150 Z"/>
+          <ellipse cx="320" cy="220" rx="120" ry="70" fill="#7a8c4a" opacity=".7"/>
+          <ellipse cx="700" cy="380" rx="100" ry="55" fill="#a9b87a" opacity=".7"/>
+          <path fill="none" stroke="#3a6da8" stroke-width="8" stroke-linecap="round" d="M180,200 C320,280 500,320 680,370 C800,410 880,460 920,490"/>
+        </g>
+      </svg>
+      <button class="map-pin" data-title="Savannah Plains" data-desc="Vast golden grasslands — the iconic image of the Mara. Lions, cheetahs, wildebeest, zebras." style="left:48%;top:50%"></button>
+      <button class="map-pin" data-title="Mara River" data-desc="The dramatic river where the migration herds make their famous crossings. Hippos, crocodiles." style="left:68%;top:62%"></button>
+      <button class="map-pin" data-title="Acacia Woodland" data-desc="Shaded groves where leopards and giraffes thrive." style="left:30%;top:36%"></button>
+      <button class="map-pin" data-title="Musiara Marsh" data-desc="A wetland sanctuary for elephants, buffalo, and waterbirds." style="left:42%;top:24%"></button>
+      <button class="map-pin" data-title="Hills & Escarpments" data-desc="The Oloololo Escarpment frames the Mara Triangle's wild west." style="left:18%;top:60%"></button>
+      <div class="popover"></div>
+      <div class="map-controls"><button data-zoom="in">+</button><button data-zoom="out">−</button></div>
+      <button class="map-toggle">Habitat View</button>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIES EXPLORER -->
+<section style="background:#f3ead3">
+  <div class="container">
+    <span class="eyebrow reveal">Wildlife</span>
+    <h2 class="section-title reveal">Explore the Wildlife</h2>
+    <div class="reveal">
+      <div class="search"><input id="species-search" placeholder="Search species by name…"></div>
+      <div class="filters">
+        <button class="active" data-species-filter="all">All Species</button>
+        <button data-species-filter="big5">Big 5</button>
+        <button data-species-filter="predators">Predators</button>
+        <button data-species-filter="herbivores">Herbivores</button>
+        <button data-species-filter="reptiles">Reptiles</button>
+      </div>
+    </div>
+    <div class="cards" id="species-grid"></div>
+  </div>
+</section>
+
+<!-- TRACK AN ANIMAL -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Field Experience</span>
+    <h2 class="section-title reveal">Track an Animal</h2>
+    <p class="section-sub reveal">Select a species to view its territory and best sighting conditions.</p>
+    <div class="track reveal">
+      <div class="track-list" id="track-list"></div>
+      <div>
+        <div class="map-wrap" id="track-map" style="aspect-ratio:16/9">
+          <svg class="map-svg" viewBox="0 0 1000 600">
+            <g class="map-svg-inner">
+              <path fill="#c9a14a" stroke="#5a4220" stroke-width="3" d="M100,150 C200,80 380,90 540,120 C720,150 900,200 920,320 C940,460 780,540 600,530 C400,520 220,500 140,420 C70,360 40,220 100,150 Z"/>
+              <path fill="none" stroke="#3a6da8" stroke-width="6" d="M180,200 C320,280 500,320 680,370 C800,410 880,460 920,490"/>
+            </g>
+          </svg>
+        </div>
+        <div class="track-info" id="track-info" style="margin-top:18px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE -->
+<section id="culture" style="background:#1a120a;color:#f3e9cf">
+  <div class="container two-col">
+    <img class="reveal" src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=1200" alt="Maasai culture">
+    <div class="reveal" data-delay="2">
+      <span class="eyebrow" style="color:var(--gold)">Cultural Encounters</span>
+      <h2 style="color:#fff;margin:8px 0 18px">Guardians of the Mara</h2>
+      <p style="color:#d8c89a">The Maasai people have been stewards of these lands for centuries. Their deep ecological knowledge, vibrant traditions, and harmonious relationship with wildlife shape the very soul of the Mara. Visit a manyatta, witness traditional dance, and learn how Maasai life intertwines with the wild.</p>
+      <p style="margin-top:24px"><a class="btn" href="https://maasai-mara-reserve.com/the-maasai-culture-guardians-of-the-mara/" target="_blank" rel="noopener">Learn More →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- BIRDS -->
+<section id="birds">
+  <div class="container">
+    <span class="eyebrow reveal">Birdlife</span>
+    <h2 class="section-title reveal">Bird Species</h2>
+    <p class="section-sub reveal">Over 500 species call the Mara home.</p>
+    <div class="filters reveal">
+      <button class="active" data-bird-filter="all">All Birds</button>
+      <button data-bird-filter="raptors">Raptors</button>
+      <button data-bird-filter="waterbirds">Waterbirds</button>
+      <button data-bird-filter="migratory">Migratory</button>
+      <button data-bird-filter="ground">Ground Birds</button>
+    </div>
+    <div class="cards" id="birds-grid"></div>
+    <div class="center mt-40 reveal"><a class="btn ghost" style="border-color:var(--bark);color:var(--bark)" href="https://maasai-mara-reserve.com/mara-birds-species/" target="_blank" rel="noopener">Full Bird List →</a></div>
+  </div>
+</section>
+
+<!-- BALLOON SAFARIS -->
+<section style="background:#f3ead3">
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">Above the Mara</span>
+      <h2 class="section-title">Balloon Safaris</h2>
+      <p>The Maasai Mara offers unrivalled balloon safaris, with its breathtaking wildlife-rich landscapes. The Maasai Mara National Reserve Management Plan prescribes the operating standards to ensure habitat protection and safety.</p>
+      <p style="margin-top:24px"><a class="btn" href="https://youtu.be/A3O6EBYsQuM" target="_blank" rel="noopener">▶ Watch Flight</a></p>
+    </div>
+    <div class="reveal" data-delay="2">
+      <div class="video-thumb">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1400" alt="Balloon safari">
+        <a class="play" href="https://youtu.be/A3O6EBYsQuM" target="_blank" rel="noopener"><span>▶</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="partials.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

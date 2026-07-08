@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maasai Mara National Reserve — Africa's Crown Jewel</title>
+<meta name="description" content="The official Maasai Mara National Reserve. Discover the Great Migration, the Big 5, Maasai culture, and conservation programmes.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="nav"></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="bg" data-parallax="0.3" style="background-image:url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=2000')"></div>
+  <div class="inner">
+    <h1 data-words>A Journey Through Africa's Crown Jewel</h1>
+    <p class="sub reveal" data-delay="3">Discover the sweeping savannahs and diverse ecosystems that make Maasai Mara a haven for wildlife and adventurers alike.</p>
+    <div class="reveal" data-delay="4" style="margin-top:32px">
+      <a class="btn" href="https://www.youtube.com/watch?v=aT_dxFNZcI8" target="_blank" rel="noopener">▶ Play Video</a>
+      <a class="btn ghost" href="attractions.html" style="margin-left:10px">Explore the Mara</a>
+    </div>
+  </div>
+  <div class="scroll-arrow">↓</div>
+</header>
+
+<!-- MAP PREVIEW -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Interactive Field Guide</span>
+    <h2 class="section-title reveal">Explore the Mara</h2>
+    <p class="section-sub reveal">Click the markers to discover the reserve's key zones and ecosystems.</p>
+    <div class="map-wrap reveal">
+      <svg class="map-svg" viewBox="0 0 1000 600" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#e9d9a8"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient>
+        </defs>
+        <g class="map-svg-inner">
+          <path fill="url(#g1)" stroke="#5a4220" stroke-width="3" d="M120,140 C200,80 360,90 520,120 C700,150 880,200 900,320 C920,460 760,520 600,510 C420,500 250,490 160,420 C90,360 60,220 120,140 Z"/>
+          <path fill="none" stroke="#3a6da8" stroke-width="6" stroke-linecap="round" d="M180,200 C300,260 460,300 640,350 C760,380 840,440 880,470"/>
+          <text x="500" y="80" text-anchor="middle" font-family="Cormorant Garamond" font-size="28" fill="#3c2a1a">MAASAI MARA NATIONAL RESERVE</text>
+          <text x="700" y="380" font-family="Inter" font-size="14" fill="#3a6da8">Mara River</text>
+        </g>
+      </svg>
+      <button class="map-pin" data-title="Savannah Plains" data-desc="Endless golden grasslands home to the Big 5 and the Great Migration." data-link="attractions.html" style="left:42%;top:48%"></button>
+      <button class="map-pin" data-title="Mara River" data-desc="The dramatic stage of the Great Migration river crossings." data-link="migration.html" style="left:62%;top:62%"></button>
+      <button class="map-pin" data-title="Acacia Forests" data-desc="Shaded woodlands where leopards rest in the trees." data-link="attractions.html" style="left:28%;top:38%"></button>
+      <button class="map-pin" data-title="Camps & Lodges" data-desc="Premium tented camps along the reserve borders." data-link="connect.html" style="left:74%;top:36%"></button>
+      <button class="map-pin" data-title="Musiara Marsh" data-desc="A rich wetland teeming with elephants and lions." data-link="attractions.html" style="left:50%;top:30%"></button>
+      <div class="popover"></div>
+      <div class="map-controls">
+        <button data-zoom="in">+</button><button data-zoom="out">−</button>
+      </div>
+      <button class="map-toggle">Habitat View</button>
+    </div>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section style="background:#f3ead3">
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">Welcome</span>
+      <h2 class="section-title">The Maasai Mara<br>National Reserve</h2>
+      <p>Welcome to the official website of the Maasai Mara National Reserve (MMNR), Africa's premier wildlife destination. Explore the breathtaking landscapes, abundant wildlife, and the famous Great Migration. Discover how we are conserving this natural wonder for future generations.</p>
+      <p style="margin-top:24px"><a class="btn ghost" style="border-color:var(--bark);color:var(--bark)" href="about.html">Read More →</a></p>
+    </div>
+    <img class="reveal" data-delay="2" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1200" alt="Wildebeest on the Mara">
+  </div>
+</section>
+
+<!-- STATS -->
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal">
+        <div class="num"><span data-count="5">0</span></div>
+        <div class="lbl">The Big 5</div>
+        <p>Home to the lion, leopard, rhinoceros, elephant, and African buffalo.</p>
+      </div>
+      <div class="stat reveal" data-delay="2">
+        <div class="num"><span data-count="1510">0</span> km²</div>
+        <div class="lbl">Land Area</div>
+        <p>Of iconic landscapes and diverse wildlife.</p>
+      </div>
+      <div class="stat reveal" data-delay="3">
+        <div class="num"><span data-count="1.5" data-decimals="1">0</span>M</div>
+        <div class="lbl">Wildebeest</div>
+        <p>Plus hundreds of thousands of zebras and gazelles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSERVATION CENTER -->
+<section style="background:#120c06;color:#f3e9cf">
+  <div class="container">
+    <span class="eyebrow reveal" style="color:var(--gold)">Conservation Center</span>
+    <h2 class="section-title reveal" style="color:#fff">Discover the Reserve</h2>
+    <p class="section-sub reveal" style="color:#bdaa84">Step into each pillar of the Mara experience.</p>
+    <div class="cards">
+      <a class="card reveal" href="attractions.html"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=900" alt=""><div class="meta"><h3>Wildlife Experiences</h3><p>Encounter the Big 5 across endless savannah.</p></div></a>
+      <a class="card reveal" data-delay="2" href="attractions.html#culture"><img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=900" alt=""><div class="meta"><h3>Cultural Encounters</h3><p>The Maasai — guardians of the Mara.</p></div></a>
+      <a class="card reveal" data-delay="3" href="attractions.html#birds"><img src="https://images.unsplash.com/photo-1551983289-3252b047e1aa?w=900" alt=""><div class="meta"><h3>Bird Species</h3><p>Over 500 species across the reserve.</p></div></a>
+      <a class="card reveal" data-delay="4" href="programmes.html"><img src="https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=900" alt=""><div class="meta"><h3>Our Programmes</h3><p>Conservation and management initiatives.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED STORIES -->
+<section>
+  <div class="container">
+    <span class="eyebrow reveal">Featured Headlines</span>
+    <h2 class="section-title reveal">Tales from the Mara</h2>
+    <div class="cards" style="margin-top:30px">
+      <a class="card reveal" href="https://maasai-mara-reserve.com/superheroes-in-green-fatigues/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=900" alt=""><div class="meta"><h3>Superheroes in Green Fatigues</h3><p>Inside the lives of Mara's frontline rangers.</p></div></a>
+      <a class="card reveal" data-delay="2" href="https://maasai-mara-reserve.com/a-spectrum-of-life-in-colour/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1551983289-3252b047e1aa?w=900" alt=""><div class="meta"><h3>A Spectrum of Life in Colour</h3><p>Birds that paint the Mara in vivid hues.</p></div></a>
+      <a class="card reveal" data-delay="3" href="https://maasai-mara-reserve.com/driven-by-passion-for-the-wild/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=900" alt=""><div class="meta"><h3>Driven by Passion for the Wild</h3><p>Stories of those who give their lives to the Mara.</p></div></a>
+    </div>
+    <div class="center mt-40 reveal"><a class="btn" href="media.html">View All Stories →</a></div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="partials.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
